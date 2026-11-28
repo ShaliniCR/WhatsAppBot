@@ -45,8 +45,33 @@ export default function App() {
 
   useEffect(() => safeSet(MESSAGES_KEY, JSON.stringify(messages)), [messages]);
 
+  // The free-tier backend sleeps when idle and takes ~30-60s to wake, so keep retrying.
   useEffect(() => {
-    api.campaigns().then(setCampaigns).catch(() => setSimError("Backend not reachable. Is the API running?"));
+    let cancelled = false;
+    let timer;
+    const load = (attempt = 0) => {
+      api
+        .campaigns()
+        .then((data) => {
+          if (cancelled) return;
+          setCampaigns(data);
+          setSimError("");
+        })
+        .catch(() => {
+          if (cancelled) return;
+          if (attempt < 30) {
+            setSimError("Waking up the server, please wait a few seconds…");
+            timer = setTimeout(() => load(attempt + 1), 4000);
+          } else {
+            setSimError("Backend not reachable. Please refresh the page.");
+          }
+        });
+    };
+    load();
+    return () => {
+      cancelled = true;
+      clearTimeout(timer);
+    };
   }, []);
 
   const add = (msg) => setMessages((m) => [...m, msg]);
@@ -63,7 +88,16 @@ export default function App() {
     setTimeout(() => patch(userMsg.id, { status: "delivered" }), 300);
     setPending((p) => p + 1);
     try {
-      const res = await call();
+      let res;
+      for (let attempt = 0; ; attempt++) {
+        try {
+          res = await call();
+          break;
+        } catch (err) {
+          if (attempt >= 3) throw err; // ~15s of retries covers a backend cold start
+          await new Promise((r) => setTimeout(r, 5000));
+        }
+      }
       patch(userMsg.id, { status: "read" });
       add({ id: uid(), from: "biz", text: res.reply, time: res.timestamp || nowIso() });
     } catch {
