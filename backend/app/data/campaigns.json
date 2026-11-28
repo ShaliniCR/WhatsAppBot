@@ -1,0 +1,60 @@
+[
+  {
+    "id": "checkup-camp",
+    "title": "Free Dental Check-up Camp",
+    "message": "🦷 *Free Dental Check-up Camp*\n\nHi! Srishti Dental Clinic is hosting a *FREE dental check-up camp* this *Sunday, 13 December 2026*, 11:00 AM to 5:00 PM at our Madhapur clinic.\n\nIncludes a check-up by *Dr. A. Manasa*, cavity & gum screening and a personalised hygiene plan. Only *30 slots*, so book early!",
+    "details": {
+      "date": "Sunday, 13 December 2026",
+      "time": "11:00 AM to 5:00 PM",
+      "location": "Srishti Dental Clinic, 1st Floor, K.R.B. House, Road No. 9, Kakatiya Hills, Madhapur, Hyderabad - 500 081",
+      "price": "Free (no charge for the check-up)",
+      "included": [
+        "Oral examination by Dr. A. Manasa",
+        "Cavity and gum health screening",
+        "Personalised oral hygiene plan and brushing guidance",
+        "Kids' check-up and fluoride advice (children under 12 must come with a parent)"
+      ],
+      "not_included": "X-rays and any treatment are not included; if needed, the cost is explained before anything is done",
+      "slots": "30 slots of 20 minutes each, first come first served; book by replying here or calling 73861 02171",
+      "eligibility": "Open to everyone, adults and children",
+      "booking_deadline": "Saturday, 12 December 2026, 8:00 PM or until slots fill"
+    }
+  },
+  {
+    "id": "whitening-festive",
+    "title": "Teeth Whitening Festive Offer",
+    "message": "✨ *Teeth Whitening Festive Offer*\n\nLight up the festive season with a brighter smile! Get *25% OFF in-office teeth whitening* at Srishti Dental Clinic.\n\n💰 Now *₹9,000* (regular ₹12,000)\n📅 Valid *1 Dec 2026 – 15 Jan 2027*\n⏱ About 1 hour, results the same day",
+    "details": {
+      "offer": "25% off in-office (light-activated) teeth whitening",
+      "price": "₹9,000 offer price (regular campaign reference price ₹12,000)",
+      "take_home_kit": "Take-home whitening kit at 15% off: ₹6,800 (regular ₹8,000)",
+      "validity": "1 December 2026 to 15 January 2027 (treatment must be done within this period)",
+      "duration": "About one hour in the clinic, immediate results",
+      "doctor": "Dr. A. Manasa",
+      "terms": [
+        "A quick check-up is done first (free with this offer) to confirm whitening is suitable",
+        "Cavities or gum problems must be treated before whitening (charged separately, cost explained at the check-up)",
+        "One offer per patient; cannot be combined with other offers",
+        "Results vary by person; whitening does not change the colour of crowns, veneers or fillings",
+        "Prior appointment required; flexible payment options available"
+      ],
+      "eligibility": "Adults (18+) with healthy teeth and gums"
+    }
+  },
+  {
+    "id": "braces-aligners",
+    "title": "Braces and Aligners Consultation",
+    "message": "😁 *Braces & Aligners Consultation*\n\nDreaming of straighter teeth? Book a *FREE orthodontic consultation* with *Dr. A. Manasa* at Srishti Dental Clinic.\n\n✔ Digital smile analysis included\n✔ Metal, ceramic braces & Invisalign clear aligners\n✔ *0% EMI* for 6, 9 or 12 months\n📅 Offer valid till *31 Jan 2027*",
+    "details": {
+      "offer": "Free orthodontic consultation (normally charged) including a digital smile analysis preview",
+      "doctor": "Dr. A. Manasa, founder and lead dentist (BDS 2011; AAID and Bioclear trained)",
+      "options_discussed": "Metal braces, ceramic braces and Invisalign clear aligners",
+      "emi": "0% EMI for 6, 9 or 12 months on braces and Invisalign through the clinic's financing partner, subject to approval; no-cost EMI applies to treatment booked before 31 January 2027",
+      "treatment_price": "Treatment cost depends on the case and the option chosen; it is explained at the consultation (not quoted in advance)",
+      "duration": "Braces usually take around 12 months or longer depending on severity; aligner duration is decided at consultation",
+      "validity": "Free consultation valid until 31 January 2027",
+      "eligibility": "Children 12+ and adults; under-18s should come with a parent",
+      "consultation_length": "About 30 minutes"
+    }
+  }
+]

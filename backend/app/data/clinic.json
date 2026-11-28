@@ -1,0 +1,98 @@
+{
+  "overview": {
+    "name": "Srishti Dental Clinic (also written Srishti Dental)",
+    "taglines": [
+      "Transforming Your Smile, Transforming Your Life.",
+      "Creating Beautiful Smiles, One Patient At a Time",
+      "Experience Painless Dentistry, Enjoy a Healthy Smile."
+    ],
+    "founded": "2015, to offer international-standard dental care to the local population",
+    "branches": "Single branch in Madhapur, Hyderabad",
+    "positioning": "Complete dental care under one roof, from routine check-ups to implants and full mouth rehabilitation; friendly, homely, comfortable setting; one-on-one personalised treatment plans; modern technology and painless dentistry",
+    "highlights": "6,000+ smiles transformed; 7,400+ teeth saved"
+  },
+  "contact": {
+    "address": "1st Floor, K.R.B. House, H. No. 1-65/29, Road No. 9, Kakatiya Hills, Madhapur, Hyderabad - 500 081",
+    "phones": ["73861 02171", "73861 02124", "040 484 431 46"],
+    "whatsapp": "+91 73861 02171 (booking, enquiries and emergencies)",
+    "email": "Not published",
+    "social": "Facebook: srishtidentalclinic; Instagram: @srishtidentalclinic; YouTube: @SrishtiDentalMadhapur",
+    "reviews": "Patient reviews are on the clinic's Google Maps listing"
+  },
+  "hours": {
+    "Monday": "Closed",
+    "Tuesday to Saturday": "9:00 AM to 8:00 PM",
+    "Sunday": "11:00 AM to 5:00 PM"
+  },
+  "booking": "Book via WhatsApp (+91 73861 02171), phone, or the 'Book An Appointment' button on the website. New patients usually start with a consultation or 'Smile Analysis Consult' with Dr. Manasa. The clinic team confirms the slot.",
+  "doctor": {
+    "name": "Dr. A. Manasa",
+    "role": "Founder and lead dentist; she is the treating doctor for all treatments",
+    "education": "BDS from Meghana Institute of Dental Sciences, Nizamabad (2011)",
+    "experience": "Trained under experienced dentists in Hyderabad and Chennai before founding the clinic in 2015",
+    "training": "Maxicourse by the American Association of Implant Dentistry (AAID) under Dr. Shankar Iyer; Bioclear concept under Dr. Prateik Gupta; continues advanced courses",
+    "philosophy": "Do what you love, love what you do. Dentistry as a blend of art and science to improve confidence and quality of life."
+  },
+  "services": {
+    "Pain Relief": {
+      "Root Canal Treatment (RCT)": "Removes infected/damaged pulp and fills the canals so the tooth keeps working. Signs: sudden pain, hot/cold sensitivity, pain on chewing, gum or facial swelling, pus. Steps: remove decay and infection, shape and fill canals, restore the tooth. Follow-up 6-12 months later. Saves the natural tooth, high success rate.",
+      "Single Sitting RCT": "Whole root canal in one visit under local anaesthetic. About one hour (complex cases longer). Mild sensitivity can last a few days and usually fades within a week.",
+      "Wisdom Tooth Removal": "Simple or surgical extraction of troublesome third molars, under local anaesthetic, with X-rays first. Mild swelling/discomfort for a few days; written aftercare given.",
+      "Bleeding Gum Treatment": "Gum examination, deep cleaning (scaling and root planing), antimicrobial mouthwash or antibiotics if needed; surgery only in severe cases.",
+      "TMJ / TMD Treatment": "For jaw pain, clicking, trouble opening the mouth, headaches. Mild cases: stress reduction, jaw exercises, diet changes, medication; severe cases: mouthguards or splints."
+    },
+    "Cosmetic": {
+      "Braces": "Brackets and wires to fix crooked/crowded teeth, overbite, underbite, crossbite, gaps. Roughly 12 months or longer depending on severity. Retainer afterwards.",
+      "Invisalign / Clear Aligners": "Transparent removable aligners, new set about every two weeks, nearly invisible, fewer visits. Total duration decided at consultation.",
+      "Veneers and Laminates": "Thin porcelain or composite shells for chips, cracks, gaps, discolouration. Usually a few appointments.",
+      "Digital Smile Designing": "Software preview of your future smile before treatment.",
+      "Teeth Whitening": "In-office: gel activated with light, about one hour, immediate results. Take-home kit: custom trays, results within a few weeks.",
+      "Smile Makeover": "Combined plan (whitening, veneers, crowns, orthodontics, implants) tailored after consultation."
+    },
+    "Teeth Replacement": {
+      "Dental Implants": "Titanium post replaces the root and carries a natural-looking crown; placed under local anaesthesia; prevents bone loss; long-lasting with care.",
+      "Crown and Bridge": "Crowns cap damaged teeth; bridges fill gaps. Materials: porcelain, ceramic, metal alloys.",
+      "Dentures": "Complete, partial and implant-supported dentures. Starts with a Smile Analysis Consult.",
+      "Full Mouth Rehabilitation": "One comprehensive plan for extensive problems across most teeth.",
+      "Missing Tooth Treatment": "Implants, bridges or dentures, chosen after examination."
+    },
+    "Preventive": {
+      "Teeth Cleaning": "Removes plaque, tartar and surface stains; for children and adults.",
+      "Kids' Dental Care": "Check-ups, cleanings, fluoride, sealants and fillings for children; home-care education for parents.",
+      "Bad Breath Treatment": "Finds and treats the cause; may include cleaning, gum therapy, decay treatment.",
+      "Fluoride Application and Sealants": "Quick and painless; ideal for children and teens."
+    },
+    "Emergency": {
+      "Emergency Dental Care": "Severe toothache, knocked-out tooth, broken tooth, abscess, lost filling/crown, mouth or jaw injury. Emergencies are prioritised: call or WhatsApp +91 73861 02171 for phone guidance and an immediate appointment if needed. What to do on Mondays or after hours is not published; ask the clinic."
+    },
+    "Painless Dentistry": {
+      "Painless Dental Treatment": "Calm environment, step-by-step explanations, pauses if uncomfortable, treatment starts only once the area is fully numb; gentle local anaesthetic and modern equipment."
+    }
+  },
+  "pricing_policy": "The clinic does NOT publish prices for any regular treatment. Pricing is described as affordable, competitive and transparent; the cost is explained after the consultation based on the case. Never quote a price or range for regular treatments.",
+  "payment": "Flexible payment options and financing plans are mentioned (for example for implants, whitening and Invisalign). Accepted payment methods are not published.",
+  "insurance": "Not published. The agent must say it is not sure and refer to the clinic.",
+  "faqs": [
+    {"q": "Where is the clinic and when is it open?", "a": "Madhapur address; Tue-Sat 9 AM-8 PM, Sun 11 AM-5 PM, closed Monday."},
+    {"q": "Who is the doctor?", "a": "Dr. A. Manasa, BDS 2011, AAID implant training."},
+    {"q": "Do you do painless treatment / root canal in one sitting?", "a": "Yes, under local anaesthesia; single-sitting RCT takes about an hour."},
+    {"q": "Do you offer Invisalign and braces?", "a": "Yes, both; consultation first, cost discussed there."},
+    {"q": "How much does it cost?", "a": "Not published; offer a consultation, phone or WhatsApp."},
+    {"q": "What if I have a dental emergency?", "a": "Call or WhatsApp 73861 02171."},
+    {"q": "Do you treat children?", "a": "Yes: kids' dental care, cleaning, fluoride, sealants."},
+    {"q": "How do I book?", "a": "WhatsApp or call, or the website booking button."}
+  ],
+  "not_published": [
+    "Treatment prices",
+    "Email address",
+    "Insurance details",
+    "Parking information",
+    "Durations for implants, crowns, dentures, veneers, whitening aftercare and full mouth rehabilitation",
+    "Emergency handling on Mondays / after hours"
+  ],
+  "data_notes": [
+    "The location is Madhapur, Hyderabad (ignore any mention of Visakhapatnam/Vizag).",
+    "Use the clinic website timings above (ignore third-party listings).",
+    "Years of experience appear inconsistently online; say the clinic was founded in 2015 and Dr. Manasa graduated in 2011 instead of quoting a number."
+  ]
+}
